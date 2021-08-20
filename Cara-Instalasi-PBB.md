@@ -1,4 +1,8 @@
 ## Kebutuhan Sistem
+Untuk menjalankan aplikasi PBB ada beberapa kebutuhan teknis yang harus dipenuhi yaitu :
+1. versi PHP minimal 5.6
+2. extension mysqli dan driver pdo
+
 ## Cara Instalasi Aplikasi
 Ada beberapa cara untuk mendapatkan aplikasi PBB, yaitu dengan menggunakan GIT Clone dan Mengunduh Kode Sumber Secara Langsung.
 
