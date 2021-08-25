@@ -11,3 +11,31 @@ Untuk menambahkan data SPPT, silakan pilih tombol tambah seperti gambar di bawah
 setelah itu akan muncul formulir data SPPT,silakan masukan data SPPT pada formulir tersebut, kemudian pilih tombol submit untuk menyimpan data yang telah di input.
 
 ![form sppt](https://user-images.githubusercontent.com/5483330/130743082-612f33ae-e363-45c5-97c5-4bddbd985886.jpg)
+
+## Mengubah Data SPPT
+
+Data SPPT yang telah di input sebelumnya dapat diubah dengan cara klik tombol ubah seperti pada gambar di bawah:
+
+![edit SPPT](https://user-images.githubusercontent.com/5483330/130744622-9e849fcb-5c37-4819-8c3a-088bda63d1f4.jpg)
+
+Setelah itu akan muncul formulir edit data SPPT, silakan input data SPPT yang akan di ubah pada formulir tersebut. dan pilih tombol submit untuk menyimpan data yang telah diubah.
+
+## Bayar Dan Melihat Tanggal Bayar SPPT
+
+ SPPT yang belum terbayar maka di status akan tertuslis terhutang, jika ingin bayar SPPT silakan pilih tombol bayar, seperti pada gambar di bawah:
+
+
+![bayar spppt](https://user-images.githubusercontent.com/5483330/130745354-4677d7bf-45d6-4918-b7fe-7332a66df0d0.jpg)
+
+setelah itu kan muncul formulir bayar, silakan pilih tanggal, bulan dan tahun, kemudian pilih tombol bayar, seperti pada gambar di bawah:
+
+![form bayar](https://user-images.githubusercontent.com/5483330/130747253-31c63809-cbf1-4219-8d3a-e49e7e9d8f20.jpg)
+
+## Download Template SPPT
+
+Untuk mendownload Laporan pembayaran SPPT dalam bentuk Microsoft Excel, silakan pilih tombol download template, seperti pada gambar di bawah:
+
+![download templte](https://user-images.githubusercontent.com/5483330/130747939-6d8131a1-483c-4604-a9dc-1511ea77dc24.jpg)
+
+ 
+
