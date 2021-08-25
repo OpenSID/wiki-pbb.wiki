@@ -38,4 +38,9 @@ Untuk mendownload Laporan pembayaran SPPT dalam bentuk Microsoft Excel, silakan 
 ![download templte](https://user-images.githubusercontent.com/5483330/130747939-6d8131a1-483c-4604-a9dc-1511ea77dc24.jpg)
 
  
+## Import Data SPPT
+
+Untuk Import data SPPT silakan pilih tombol import seperti pada gambar di bawah:
+
+![import sppt](https://user-images.githubusercontent.com/5483330/130749605-8af1b07f-60e0-4ffd-9966-955ef73b85ff.jpg)
 
