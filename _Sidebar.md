@@ -1,6 +1,7 @@
 * [Home](https://github.com/OpenSID/wiki-pbb/wiki)
 * [Cara Instalasi](https://github.com/OpenSID/wiki-pbb/wiki/Cara-Instalasi-PBB)
 * [Dashboard](https://github.com/OpenSID/wiki-pbb/wiki/Dashboard)
+* [SPPT](https://github.com/OpenSID/wiki-pbb/wiki/SPPT)
 * [Data Rayon](https://github.com/OpenSID/wiki-pbb/wiki/Data-Rayon)
 * [Data RT](https://github.com/OpenSID/wiki-pbb/wiki/Data-RT)
 * [Data users](https://github.com/OpenSID/wiki-pbb/wiki/Data-Users)
