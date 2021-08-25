@@ -4,5 +4,10 @@ Surat Pemberitahuan Pajak Terutang adalah Surat Keputusan dari Kantor Pelayanan 
 
 ## Menambahkan Data SPPT
 
-Untuk menambahkan  
+Untuk menambahkan data SPPT, silakan pilih tombol tambah seperti gambar di bawah ini:
+
 ![tambah sppt](https://user-images.githubusercontent.com/5483330/130741949-186494e2-e1cf-41e0-9e74-96124c3e947e.jpg)
+
+setelah itu akan muncul formulir data SPPT,silakan masukan data SPPT pada formulir tersebut, kemudian pilih tombol submit untuk menyimpan data yang telah di input.
+
+![form sppt](https://user-images.githubusercontent.com/5483330/130743082-612f33ae-e363-45c5-97c5-4bddbd985886.jpg)
