@@ -16,6 +16,12 @@ Untuk mendownload file penerimaan rayon silakan pilih tombol download, seperti g
 
 ![download ](https://user-images.githubusercontent.com/5483330/130899021-deb7d7bf-6c49-4a72-90f9-acef7b702b68.jpg)
 
+Setelah mengklik tombol download makan akan ada pilihan buka dengan web atau microsoft excel. silakan pilih salah satu untuk membuka laporannya.
+berikut merupakan contoh laporan yang di tampilkan melalui web.pilih gambar print,untuk melakukan proses cetak.
+
+![laporan exel](https://user-images.githubusercontent.com/5483330/130899564-90e5ea60-cd61-4e28-ae57-bc200c58cb94.jpg)
+
+
 
 
 
