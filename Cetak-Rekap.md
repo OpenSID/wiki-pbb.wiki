@@ -22,6 +22,6 @@ berikut merupakan contoh laporan yang di tampilkan melalui web.pilih gambar prin
 ![laporan exel](https://user-images.githubusercontent.com/5483330/130899564-90e5ea60-cd61-4e28-ae57-bc200c58cb94.jpg)
 
 
-
+Untuk mencetak laporan berdasarkan bulan rayon, tanggal rayon, tanggal bayar dan penyetoran bank, langkah yang dilakukan sama seperti langkah di atas penerimaan rayon.
 
 
