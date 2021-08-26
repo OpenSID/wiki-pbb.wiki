@@ -1,1 +1,1 @@
--
+Laporan data rayon yang sudah di buat dapat di print berbentuk tabel, dalam file microsoft excel.
