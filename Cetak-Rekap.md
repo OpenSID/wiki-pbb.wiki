@@ -12,4 +12,10 @@ Setelah mengklik tombol filter maka data penerimaan rayon akan di tampilkan sepe
 
 ![data filter](https://user-images.githubusercontent.com/5483330/130898612-c6495b32-51a0-47be-9ca2-0748c18f990b.jpg)
 
+Untuk mendownload file penerimaan rayon silakan pilih tombol download, seperti gambar di bawah:
+
+![download ](https://user-images.githubusercontent.com/5483330/130899021-deb7d7bf-6c49-4a72-90f9-acef7b702b68.jpg)
+
+
+
 
