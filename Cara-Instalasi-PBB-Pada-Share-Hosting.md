@@ -40,16 +40,21 @@ Kemudian silahkan masuk ke folder project dan ketik perintah composer install un
 
 ![Screenshot_6](https://user-images.githubusercontent.com/5483330/137177374-084016f4-94f5-40cb-9e10-66460c81eefa.png)
 
-
-![Screenshot_7](https://user-images.githubusercontent.com/5483330/137177934-cbdf1253-99a9-48f7-ab53-471ea0aef152.png)
+Kemudian silahkan rename file .env.example menjadi .env dan .htaccess.example menjadi .htaccess seperti dibawah ini 
 
 ![Screenshot_7 copy](https://user-images.githubusercontent.com/5483330/137178868-c2283267-ecab-4a81-9557-a954e415e9a2.jpg)
 
-### Setting Koneksi Database
+### Konfigurasi Database
+Tahapan selanjutnya adalah melakukan pembuatan database yang akan digunakan nantinya.
 
 ![Screenshot_10](https://user-images.githubusercontent.com/5483330/137179263-414620a5-24de-4a35-941c-609363630147.png)
 
+Setelah selesai membuat database, langah selanjutnya adalah membuat user MySQL.
+
 ![Screenshot_11](https://user-images.githubusercontent.com/5483330/137179790-f4c1034b-9f7d-40ca-ae00-3ce4427c7a59.png)
+
+Kemudian memberikan akses user ke database tersebut.
+
 ![Screenshot_12](https://user-images.githubusercontent.com/5483330/137180046-945595f9-8be7-4069-9976-b2423ec34818.png)
 ![Screenshot_13](https://user-images.githubusercontent.com/5483330/137180052-696b2d61-e9cf-47bd-988f-582a95842dcb.png)
 ![Screenshot_15](https://user-images.githubusercontent.com/5483330/137180503-f3ff2836-3693-47cf-b60d-807ccfa356bb.png)
