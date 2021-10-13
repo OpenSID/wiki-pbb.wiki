@@ -1,4 +1,5 @@
 Pada panduan ini kita akan melakukan deploy aplikasi pada share hosting. kita akan melakukan deploy pada alamat http://aplikasipbb.demo.opensid.my.id, langkah pertama adalah membuat subdomain nya terlebih dahulu dengan cara seperti ini 
+
 ![Screen Shot 2021-10-13 at 22 28 38](https://user-images.githubusercontent.com/5483330/137165108-10285180-8232-48d0-8c64-4dceed94a739.png)
 ### Upload Source Code Aplikasi PBB
 Sebelum melakukan proses upload, pastikan lokasi folder yang menjadi target upload sudah benar, jika sudah maka silahkan klik upload untuk melakukan upload source code aplikasi PBB yang sudah anda download.
