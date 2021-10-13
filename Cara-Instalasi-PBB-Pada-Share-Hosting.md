@@ -4,7 +4,9 @@ Pada panduan ini kita akan melakukan deploy aplikasi pada share hosting. kita ak
 ### Upload Source Code Aplikasi PBB
 Sebelum melakukan proses upload, pastikan lokasi folder yang menjadi target upload sudah benar, jika sudah maka silahkan klik upload untuk melakukan upload source code aplikasi PBB yang sudah anda download.
 ![Screen Shot 2021-10-13 at 22 31 20](https://user-images.githubusercontent.com/5483330/137166279-f62bfed9-d20e-44ba-8566-5ba6cacfff3a.jpg)
-sekarang pilih file aplikasi PBB yang akan di upload dan tunggu sampai proses upload selesai 100%.
+
+Sekarang pilih file aplikasi PBB yang akan di upload dan tunggu sampai proses upload selesai 100%.
+
 ![1Screen Shot 2021-10-13 at 22 38 49](https://user-images.githubusercontent.com/5483330/137167244-12ae6953-c6e3-4274-8ca4-cfc9e93213c3.jpg)
 setelah file terupload, kita harus melakukan proses extrack file, silahkan klik kanan pada file dan pilih extrack.
 ![Screen Shot 2021-10-13 at 22 41 30](https://user-images.githubusercontent.com/5483330/137168210-04f72e0e-8f5b-4f39-8a9c-03910a544b7a.png)
