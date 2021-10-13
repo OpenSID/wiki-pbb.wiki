@@ -24,6 +24,9 @@ Ada beberapa cara untuk mendapatkan aplikasi PBB, yaitu dengan menggunakan GIT C
 
 ![Screen Shot 2021-08-20 at 14 31 19](https://user-images.githubusercontent.com/5483330/130197070-7f37cc4e-2b25-42ac-a195-9756340a992f.png)
 
+### Artikel Terkait
+[Cara Instalasi Aplikasi PBB Pada Share Hosting](https://github.com/OpenSID/wiki-pbb/wiki/Cara-Instalasi-PBB-Pada-Share-Hosting)
+
 
 
 
