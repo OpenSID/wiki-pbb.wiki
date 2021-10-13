@@ -8,26 +8,36 @@ Sebelum melakukan proses upload, pastikan lokasi folder yang menjadi target uplo
 Sekarang pilih file aplikasi PBB yang akan di upload dan tunggu sampai proses upload selesai 100%.
 
 ![1Screen Shot 2021-10-13 at 22 38 49](https://user-images.githubusercontent.com/5483330/137167244-12ae6953-c6e3-4274-8ca4-cfc9e93213c3.jpg)
-setelah file terupload, kita harus melakukan proses extrack file, silahkan klik kanan pada file dan pilih extrack.
+
+Setelah proses upload seleai, langkah selanjutnya adalah melakukan proses extrack file, silahkan klik kanan pada file dan pilih extrack.
+
 ![Screen Shot 2021-10-13 at 22 41 30](https://user-images.githubusercontent.com/5483330/137168210-04f72e0e-8f5b-4f39-8a9c-03910a544b7a.png)
-kemudian pilih extrack files here.
+
+Kemudian pilih extrack files here untuk memulai proses extraksi.
+
 ![Screen Shot 2021-10-13 at 22 41 40](https://user-images.githubusercontent.com/5483330/137168226-bb79c946-1d29-4109-a8ed-8e0a51ca9ae6.png)
-selanjutnya kita akan melihat sebuah folder dengan nama pbb_desa-master, ini adalah folder hasil extrack
+
+Setelah proses extrack selesai maka selanjutnya kita akan melihat sebuah folder baru dengan nama pbb_desa-master, ini adalah folder aplikasi PBB.
+
 ![Screen Shot 2021-10-13 at 22 48 52](https://user-images.githubusercontent.com/5483330/137168696-92b99bac-803d-4501-a124-4b684114fd59.png)
 
-sekarang semua file harus dipindahkan ke folder subdomain utama, silahkan pilih semua file, klik kanan dan pilih move
+Sekarang semua file harus dipindahkan ke folder subdomain utama, silahkan pilih semua file, klik kanan dan pilih move.
+
 ![1Screenshot_2 copy](https://user-images.githubusercontent.com/5483330/137176392-5ed858eb-b69e-4125-bced-f7f83e6da4df.jpg)
 
 ![1Screenshot_3 copy](https://user-images.githubusercontent.com/5483330/137176776-0a2f7324-abcf-46fb-8ea8-422ee73e002d.jpg)
 
-sekarang ketika domain di akses akan muncul seperti ini 
+Sampai tahap ini proses upload file dan restruktur file sudah selesai dan ketika domain di akses akan muncul seperti ini. 
 ![Screenshot_4](https://user-images.githubusercontent.com/5483330/137177213-a2f72336-5bbf-4950-af38-208034d98fb7.png)
 
 
-### install dededency
+### Melakukan Instalasi Depedency Yang Dibutuhkan
+APlikasi PBB sudah menggunakan composer sebagai management library, jadi patikan vendor hosting anda sudah support composer dan bisa di akses melalui terminal.
+
 ![Screenshot_5](https://user-images.githubusercontent.com/5483330/137177143-f1e99239-9402-45b2-a55c-0286f07e020b.png)
-cd aplikasipbb.demo.opensid.my.id
-composer install
+
+Kemudian silahkan masuk ke folder project dan ketik perintah composer install untuk melakukan instalasi 
+
 ![Screenshot_6](https://user-images.githubusercontent.com/5483330/137177374-084016f4-94f5-40cb-9e10-66460c81eefa.png)
 
 
