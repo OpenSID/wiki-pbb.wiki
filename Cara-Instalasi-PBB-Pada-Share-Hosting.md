@@ -12,6 +12,43 @@ kemudian pilih extrack files here.
 selanjutnya kita akan melihat sebuah folder dengan nama pbb_desa-master, ini adalah folder hasil extrack
 ![Screen Shot 2021-10-13 at 22 48 52](https://user-images.githubusercontent.com/5483330/137168696-92b99bac-803d-4501-a124-4b684114fd59.png)
 
+sekarang semua file harus dipindahkan ke folder subdomain utama, silahkan pilih semua file, klik kanan dan pilih move
+![1Screenshot_2 copy](https://user-images.githubusercontent.com/5483330/137176392-5ed858eb-b69e-4125-bced-f7f83e6da4df.jpg)
+
+![1Screenshot_3 copy](https://user-images.githubusercontent.com/5483330/137176776-0a2f7324-abcf-46fb-8ea8-422ee73e002d.jpg)
+
+sekarang ketika domain di akses akan muncul seperti ini 
+![Screenshot_4](https://user-images.githubusercontent.com/5483330/137177213-a2f72336-5bbf-4950-af38-208034d98fb7.png)
+
+
+### install dededency
+![Screenshot_5](https://user-images.githubusercontent.com/5483330/137177143-f1e99239-9402-45b2-a55c-0286f07e020b.png)
+cd aplikasipbb.demo.opensid.my.id
+composer install
+![Screenshot_6](https://user-images.githubusercontent.com/5483330/137177374-084016f4-94f5-40cb-9e10-66460c81eefa.png)
+
+
+![Screenshot_7](https://user-images.githubusercontent.com/5483330/137177934-cbdf1253-99a9-48f7-ab53-471ea0aef152.png)
+
+![Screenshot_7 copy](https://user-images.githubusercontent.com/5483330/137178868-c2283267-ecab-4a81-9557-a954e415e9a2.jpg)
+
+### Setting Koneksi Database
+
+![Screenshot_10](https://user-images.githubusercontent.com/5483330/137179263-414620a5-24de-4a35-941c-609363630147.png)
+
+![Screenshot_11](https://user-images.githubusercontent.com/5483330/137179790-f4c1034b-9f7d-40ca-ae00-3ce4427c7a59.png)
+![Screenshot_12](https://user-images.githubusercontent.com/5483330/137180046-945595f9-8be7-4069-9976-b2423ec34818.png)
+![Screenshot_13](https://user-images.githubusercontent.com/5483330/137180052-696b2d61-e9cf-47bd-988f-582a95842dcb.png)
+![Screenshot_15](https://user-images.githubusercontent.com/5483330/137180503-f3ff2836-3693-47cf-b60d-807ccfa356bb.png)
+![Screenshot_16](https://user-images.githubusercontent.com/5483330/137180634-3dadc6f8-1e64-4831-bdd0-f4a36ab8ce59.png)
+![Screenshot_17](https://user-images.githubusercontent.com/5483330/137181008-4b485f3d-c904-4d9b-8653-4a0568be6185.png)
+
+
+
+
+
+
+
 
 
 
