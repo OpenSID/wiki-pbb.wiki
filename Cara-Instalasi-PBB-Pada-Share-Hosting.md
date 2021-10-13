@@ -56,10 +56,25 @@ Setelah selesai membuat database, langah selanjutnya adalah membuat user MySQL.
 Kemudian memberikan akses user ke database tersebut.
 
 ![Screenshot_12](https://user-images.githubusercontent.com/5483330/137180046-945595f9-8be7-4069-9976-b2423ec34818.png)
+
+Tambahkan priviilages dan klik simpan.
+
 ![Screenshot_13](https://user-images.githubusercontent.com/5483330/137180052-696b2d61-e9cf-47bd-988f-582a95842dcb.png)
+
+Langkah selanjutnya adalah melakukan upload database, silahkan buka PhpMyAdmin, klik import dan pilih database.
+
 ![Screenshot_15](https://user-images.githubusercontent.com/5483330/137180503-f3ff2836-3693-47cf-b60d-807ccfa356bb.png)
+
+jika proses import berhasil maka akan muncul list tabel seperti berikut.
+
 ![Screenshot_16](https://user-images.githubusercontent.com/5483330/137180634-3dadc6f8-1e64-4831-bdd0-f4a36ab8ce59.png)
+
+Langkah selanjutnya adalah konfigurasi database, silahkan buka file .env dan sesuaikan konfigurasi.
+
 ![Screenshot_17](https://user-images.githubusercontent.com/5483330/137181008-4b485f3d-c904-4d9b-8653-4a0568be6185.png)
+
+Jika sudah selesai semua, seharusnya apliaksi sudah bisa di akses dengan baik.
+
 ![Screenshot_18](https://user-images.githubusercontent.com/5483330/137181109-1c14bc2f-3e4d-4ae9-8fa5-45ecbcfc5263.png)
 
 
