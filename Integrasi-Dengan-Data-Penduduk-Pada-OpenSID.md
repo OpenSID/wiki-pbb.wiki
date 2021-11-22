@@ -1,0 +1,2 @@
+aplikasi PBB bisa melakukan pengambilan data penduduk sebagai objek pajak dari aplikasi OpenSID, untuk melakukan hal ini anda harus melakukan instalasi aplikasi opensid API sebagai penghubung antara aplikasi PBB dan aplikasi OpenSID.
+Adapun cara instalasi aplikasi OpenSID API bisa dibaca disini  https://github.com/OpenSID/OpenSID/wiki/Cara-Install-OpenSID-API
