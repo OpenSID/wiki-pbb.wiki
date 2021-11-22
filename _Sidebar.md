@@ -6,6 +6,7 @@
 * [Data RT](https://github.com/OpenSID/wiki-pbb/wiki/Data-RT)
 * [Data users](https://github.com/OpenSID/wiki-pbb/wiki/Data-Users)
 * [Setting Aplikasi](https://github.com/OpenSID/wiki-pbb/wiki/Setting-Aplikasi)
+* [Integrasi Dengan OpenSID](https://github.com/OpenSID/wiki-pbb/wiki/Integrasi-Dengan-Data-Penduduk-Pada-OpenSID)
 * Transaksi
     * [Input Pembayaran](https://github.com/OpenSID/wiki-pbb/wiki/Input-Pembayaran)
 * Rekap Pembayaran
