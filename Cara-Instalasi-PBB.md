@@ -13,9 +13,10 @@ Ada beberapa cara untuk mendapatkan aplikasi PBB, yaitu dengan menggunakan GIT C
 
 3. Kemudian pindahkan kode sumber ke folder htdocs atau www
 4. Buka terminal dan jalankan perintah `composer install`
-5. Buat sebuah database baru dengan nama pajak dan import file pajak.sql yang ada di dalam folder pbb_desa/database.
+5. Buat sebuah database baru dengan nama pbb_opensid dan import file pajak.sql yang ada di dalam folder pbb_desa/database.
 6. Salin dan ubah file `.env.example` tadi menjadi `.env` kemudian sesuaikan isinya.
-7. Silahkan buka web browser dan akses http://localhost/pbb_desa dan akan muncul halaman login.
+7. Salin dan ubah file `.htaccess.example` tadi menjadi `.htaccess`.
+8. Silahkan buka web browser dan akses http://localhost/pbb_desa dan akan muncul halaman login.
 
 ![Screen Shot 2021-08-20 at 14 30 14](https://user-images.githubusercontent.com/5483330/130196917-c42179f2-8e53-4d98-9a31-94533f497d68.png)
 
